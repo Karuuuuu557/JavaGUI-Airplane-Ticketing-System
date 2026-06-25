@@ -1,0 +1,8 @@
+bin/
+target/
+.settings/
+*.class
+
+# OS/editor
+.DS_Store
+Thumbs.db
